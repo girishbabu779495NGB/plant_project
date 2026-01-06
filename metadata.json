@@ -1,0 +1,7 @@
+{
+  "name": "FloraCare - Smart Plant Scheduler",
+  "description": "An AI-powered plant care management system that helps you schedule watering, fertilizing, and sunlight exposure with smart tips from Gemini.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
